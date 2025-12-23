@@ -1,0 +1,715 @@
+[
+  {
+    "abstract_index": 1,
+    "abstract_text": "1. Environ Pollut. 2025 Jun 19:126687. doi: 10.1016/j.envpol.2025.126687. Online \nahead of print.",
+    "entities": [
+      "JUN 19:126687"
+    ]
+  },
+  {
+    "abstract_index": 3,
+    "abstract_text": "Chiv\u00e9 C(1), Eon-Bertho A(2), Mart\u03afn-Faivre L(3), T\u00eate A(4), Izabelle C(5), \nSallenave JM(3), Garcia-Verdugo I(6), Baeza-Squiban A(2).",
+    "entities": [
+      "BAEZA-SQUIBAN"
+    ]
+  },
+  {
+    "abstract_index": 4,
+    "abstract_text": "Author information:\n(1)Universit\u00e9 Paris Cit\u00e9, Functional and Adaptive Biology unit, UMR8251-CNRS, \nParis, France; French Environment and Energy Management Agency 20, avenue du \nGr\u00e9sill\u00e9 - BP 90406 49004 Angers, France.\n(2)Universit\u00e9 Paris Cit\u00e9, Functional and Adaptive Biology unit, UMR8251-CNRS, \nParis, France.\n(3)Universit\u00e9 Paris Cit\u00e9, Inflamex Excellence Laboratory, INSERM UMR-1152-PHERE, \nF-75018 Paris, France.\n(4)Universit\u00e9 Paris Cit\u00e9, INSERM, Health & Functional Exposomics - HealthFex, \nU1124, 75006, Paris, France.\n(5)PICMO (Cellular and Molecular Imaging Platform) - US25 Inserm, UAR3612 CNRS - \nFacult\u00e9 de Pharmacie de Paris, Universit\u00e9 Paris Cit\u00e9, Paris, France.\n(6)Universit\u00e9 Paris Cit\u00e9, Inflamex Excellence Laboratory, INSERM UMR-1152-PHERE, \nF-75018 Paris, France. Electronic address: ignacio.garcia-verdugo@inserm.fr.",
+    "entities": [
+      "UAR3612"
+    ]
+  },
+  {
+    "abstract_index": 5,
+    "abstract_text": "Humans are exposed to various contaminants, including fine atmospheric particles \n(PM2.5) and respiratory viruses. Epidemiological studies have demonstrated a \npositive association between exposure to PM2.5 and the severity of viral \ninfections, including those caused by influenza viruses. Nevertheless, there is \na paucity of in vitro studies investigating the underlying mechanisms, \nespecially in the context of repeated exposures to PM2.5, which more \nrealistically reflect human exposure. This study aimed to perform repeated \nexposures to PM2.5 collected in Paris on an in vitro bronchial epithelium model \nat the air-liquid interface (ALI) prior to infection with influenza A virus \n(IAV), and assessed modulations of antiviral responses. This work firstly \ndemonstrated particle internalisation and a sustained pro-inflammatory response \nduring repeated exposures to PM2.5. Repeated exposures to PM2.5 prior to IAV \ninfection revealed a downregulation of the interferon (IFN) pathway without",
+    "entities": [
+      "INTERFERON (IFN)"
+    ]
+  },
+  {
+    "abstract_index": 9,
+    "abstract_text": "2. Ann Epidemiol. 2025 Jun 19:S1047-2797(25)00132-2. doi: \n10.1016/j.annepidem.2025.06.010. Online ahead of print.",
+    "entities": [
+      "JUN 19:S1047-2797(25)00132-2"
+    ]
+  },
+  {
+    "abstract_index": 11,
+    "abstract_text": "B\u00f8\u00e5s H(1), Sepp\u00e4l\u00e4 E(2), Veneti L(3), St\u00e5lcrantz J(2), Berild JD(2), Dahl J(2), \nPaulsen TH(2).",
+    "entities": [
+      "SEPP\u00c4L\u00c4"
+    ]
+  },
+  {
+    "abstract_index": 13,
+    "abstract_text": "BACKGROUND: Many countries reported missing and atypical influenza and RSV \nseasons during the COVID-19 pandemic. Here we describe the incidence and \nseasonality of COVID-19, influenza, and RSV hospitalizations in Norway between \n2017-2024, and the disease burden between 2022-2024.\nMETHODS: Using nationwide data on ICD-10 discharge codes, procedure codes and \nlaboratory results, we calculate the incidence of COVID-19, influenza, and RSV \nhospitalizations, by age group, week and surveillance year between January 2017 \nto April 2024, and report proportions receiving intensive care, deaths and \nlength of stay between 2022-2024.\nRESULTS: The transmission of influenza and RSV was interrupted the first year of \nthe COVID-19 pandemic and reemerged with epidemics outside of the normal \nseasonality in 2021/2022, after COVID-19 restrictions were removed. Between \n2022-2024, COVID-19 was a greater contributor to hospitalizations than influenza \nand RSV, with higher mortality rate within two weeks",
+    "entities": [
+      "COVID-19",
+      "COVID-19"
+    ]
+  },
+  {
+    "abstract_index": 15,
+    "abstract_text": "DOI: 10.1016/j.annepidem.2025.06.010\nPMID: 40543765",
+    "entities": [
+      "40543765"
+    ]
+  },
+  {
+    "abstract_index": 28,
+    "abstract_text": "Author information:\n(1)Department of Microbiology, The University of Alabama at Birmingham, \nBirmingham, AL 35294, USA.\n(2)Department of Medicine, Division of Clinical Immunology and Rheumatology, The \nUniversity of Alabama at Birmingham, Birmingham, AL 35294, USA.\n(3)Flow Cytometry and Single Cell Core, The University of Alabama at Birmingham, \nBirmingham, AL 35294, USA.\n(4)Department of Medicine, Division of Infectious Disease, The University of \nAlabama at Birmingham, Birmingham, AL 35294, USA.\n(5)Department of Biomedical Informatics and Data Science, The University of \nAlabama at Birmingham, Birmingham, AL 35294, USA.\n(6)Department of Microbiology and Immunology, Emory University, Atlanta, GA \n30322, USA.\n(7)Department of Microbiology, The University of Alabama at Birmingham, \nBirmingham, AL 35294, USA; Department of Biomedical Informatics and Data \nScience, The University of Alabama at Birmingham, Birmingham, AL 35294, USA.\n(8)Department of Microbiology, The University of Alabama ",
+    "entities": [
+      "GA",
+      "GA"
+    ]
+  },
+  {
+    "abstract_index": 29,
+    "abstract_text": "While human and mouse memory B cells (MBCs) can express the transcription factor \nT-bet, its role in regulating MBC function remains unclear. We characterized \nmultiple transcriptionally distinct clusters of mature, somatically mutated \nnucleoprotein (NP)-specific MBCs in lymph nodes (LNs) and lungs of \ninfluenza-infected mice. Although none of the MBCs expressed the plasma cell \n(PC) lineage commitment factor Blimp1, one cluster was enriched for Tbx21+ \ncells. Similar to the previously described human T-bet+ effector MBC (eMBC) \npopulation, Tbx21+ mouse MBCs upregulated gene networks associated with effector \nmetabolism, protein synthesis, and the unfolded protein response. Constitutive \nand inducible ablation of T-bet in murine B cells showed that T-bet expression \nby MBCs was required for persistence of LN and lung eMBCs with rapid in vitro \nand in vivo PC differentiation potential. Thus, T-bet marks NP+ eMBCs that are \npoised to differentiate, and it regulates maintenance of lung-r",
+    "entities": [
+      "BLIMP1",
+      "TBX21",
+      "TBX21",
+      "T-BET",
+      "T-BET",
+      "T-BET",
+      "MBC"
+    ]
+  },
+  {
+    "abstract_index": 34,
+    "abstract_text": "CRISPR-Cas13a coupled with recombinase aided amplification: Development of an \nultrasensitive point - of - care detection method for visual diagnosis of egg \ndrop syndrome virus.",
+    "entities": [
+      "RECOMBINASE"
+    ]
+  },
+  {
+    "abstract_index": 35,
+    "abstract_text": "Wang H(1), Yan Y(1), Codjia CR(1), Dan Y(1), Li L(1), He S(2), Yang X(1), Chen \nL(1), Liu H(3), Wang X(4).",
+    "entities": [
+      "CODJIA",
+      "LI"
+    ]
+  },
+  {
+    "abstract_index": 37,
+    "abstract_text": "Egg Drop Syndrome Virus (EDSV) infection in poultry causes a significant drop in \negg - laying rate, harming poultry farms' economic benefits. A sensitive and \nspecific EDSV detection method is urgently needed in clinical practice. The \nCRISPR-Cas13a system can detect various targets specifically, and \nrecombinase-aided amplification (RAA) can rapidly amplify nucleic acids. \nTherefore, in this experiment, the RAA was integrated with the CRISPR-Cas13a \nsystem to develop a novel, visual, ultrasensitive and point - of - care \ndetection method for EDSV. In this experiment, the reaction system was \noptimized, and its sensitivity, specificity, repeatability, and clinical sample \nvalidation were conducted and evaluated. The results showed that the optimal \nconcentration of the obtained Cas13a protein was 2.4\u00a0mg/mL, and that of crRNA 1 \nwas 100\u00a0\u03bcg/\u03bcL. This method not only showed rapid detection (30-50\u00a0min), very \nhigh sensitivity, with the detection limit reaching 1 copy/\u03bcL, but also showed \ng",
+    "entities": [
+      "CAS13A",
+      "CRRNA 1"
+    ]
+  },
+  {
+    "abstract_index": 42,
+    "abstract_text": "IFITM knockout DF1 cells produce higher influenza and newcastle disease viral \nyields: a proof of concept for avian origin cell-based vaccine production.",
+    "entities": [
+      "IFITM"
+    ]
+  },
+  {
+    "abstract_index": 44,
+    "abstract_text": "Author information:\n(1)The Pirbright Institute, Ash Road, Pirbright, Surrey GU24 0NF, UK. Electronic \naddress: ahmed.ibrahim@pirbright.ac.uk.\n(2)The Pirbright Institute, Ash Road, Pirbright, Surrey GU24 0NF, UK.\n(3)The Pirbright Institute, Ash Road, Pirbright, Surrey GU24 0NF, UK. Electronic \naddress: john.hammond@pirbright.ac.uk.",
+    "entities": [
+      "UK",
+      "UK",
+      "UK"
+    ]
+  },
+  {
+    "abstract_index": 45,
+    "abstract_text": "Vaccines remain essential for the control of infectious diseases during poultry \nproduction, especially in high density systems. Many of poultry vaccines are \ncurrently grown in embryonated chicken eggs (ECE) or egg derived primary cells. \nThese systems can be relatively costly and present a potential risk of supply \nduring pandemics when demand for ECE can be high. Furthermore, the scale up of \nECE vaccine production can be challenging at short notice, especially when the \nsafe disposal of biohazardous waste is required. Avian-origin immortalised cell \nlines have the potential to be an ideal surrogate and remove the need to use ECE \ndue to species match. However, the viral yield is often much lower than that of \nECE which is at least partly due to the activation of interferon responses. One \nsuch response is driven by the interferon-inducible transmembrane proteins \n(IFITM) that are potent broad range viral restriction factors inhibiting viral \ncell entry. Using CRISPR/Cas9 we deleted",
+    "entities": [
+      "INTERFERON-INDUCIBLE TRANSMEMBRANE PROTEINS",
+      "IFITM"
+    ]
+  },
+  {
+    "abstract_index": 49,
+    "abstract_text": "7. Biomed Pharmacother. 2025 Jun 20;189:118252. doi:\n10.1016/j.biopha.2025.118252.  Online ahead of print.",
+    "entities": [
+      "JUN 20;189:118252"
+    ]
+  },
+  {
+    "abstract_index": 50,
+    "abstract_text": "Targeting SARS-CoV-2 RNA-dependent RNA polymerase with the coumarin derivative \nBPR2-D2: Evidence from cell-based and enzymatic studies.",
+    "entities": [
+      "COUMARIN"
+    ]
+  },
+  {
+    "abstract_index": 51,
+    "abstract_text": "Tang WF(1), Tsai HP(2), Chin YF(2), Tsai SK(3), Lin CC(4), Ngo ST(5), Liang \nPH(6), Jheng JR(7), Hsieh CF(8), Lee JC(9), Chang YH(10), Chang TY(11), Lin \nCY(1), Lin GH(1), Cai JY(1), Chen YL(12), Chen YS(7), Liu PC(2), Yang CM(2), \nShadbahr T(13), Tang J(13), Wang LY(14), Chen CC(3), Hsu SC(3), Lee HY(15), Wang \nWC(15), Thai QM(5), Pham MQ(16), Horng JT(17).",
+    "entities": [
+      "WF(1",
+      "NGO"
+    ]
+  },
+  {
+    "abstract_index": 53,
+    "abstract_text": "The rapid mutation rate of SARS-CoV-2 highlights the urgent need for continuous \ndrug development to enhance both efficacy and safety. BPR2-D2, an angular \ncoumarin derivative, has previously shown notable anti-influenza activity and \nbroad-spectrum inhibitory effects against RNA viruses. In this study, we found \nthat BPR2-D2 exhibits potent antiviral activity against multiple SARS-CoV-2 \nvariants, including several variants of concern, at nanomolar concentrations. \nNotably, BPR2-D2 effectively disrupted viral RNA and protein synthesis in \ninfected cells while mitigating pro-inflammatory cytokines triggered by viral \nreplication. Our investigation of SARS-CoV-2 RdRp activity employed in silico \nanalyses, including molecular docking, dynamic simulations, and binding free \nenergy calculations. BPR2-D2 demonstrated superior binding affinity to the \nRNA-dependent RNA polymerase (RdRp) of SARS-CoV-2 compared to remdesivir. \nAdditionally, it exhibited an increased synergistic inhibitory acti",
+    "entities": [
+      "BPR2-D2",
+      "BPR2-D2",
+      "COUMARIN",
+      "ACTI"
+    ]
+  },
+  {
+    "abstract_index": 64,
+    "abstract_text": "9. J Health Popul Nutr. 2025 Jun 20;44(1):211. doi: 10.1186/s41043-025-00850-1.",
+    "entities": [
+      "JUN"
+    ]
+  },
+  {
+    "abstract_index": 67,
+    "abstract_text": "Author information:\n(1)Fundaci\u00f3n Ciencia & Vida, Av. Del Valle Norte 725, 8580702, Santiago, Chile.\n(2)ECLIPSE Consortium, Av. Del Valle Norte 725, 8580702, Santiago, Chile.\n(3)Vital Wave, 555 Bryant St., #226, Palo Alto, CA, 94301-1704, USA.\n(4)Facultad de Ingenier\u00eda, Universidad San Sebasti\u00e1n, Av. Del Valle Norte 725, \n8580702, Santiago, Chile.\n(5)Center for Outbreak Response Innovation, Johns Hopkins University, Baltimore, \nUSA.\n(6)Fundaci\u00f3n Ciencia & Vida, Av. Del Valle Norte 725, 8580702, Santiago, Chile. \ntomas@dlab.cl.\n(7)ECLIPSE Consortium, Av. Del Valle Norte 725, 8580702, Santiago, Chile. \ntomas@dlab.cl.\n(8)Facultad de Ingenier\u00eda, Universidad San Sebasti\u00e1n, Av. Del Valle Norte 725, \n8580702, Santiago, Chile. tomas@dlab.cl.",
+    "entities": [
+      "WAVE"
+    ]
+  },
+  {
+    "abstract_index": 71,
+    "abstract_text": "Conflict of interest statement: Declarations. Ethics approval and consent to \nparticipate: Not applicable. Consent for publication: Not applicable. Competing \ninterests: BP is the CEO of Vital Wave, the company that manages the ECLIPSE \nconsortium. AB, TM, AJM, AK, and TPA declare that there are no Conflict of \ninterest.",
+    "entities": [
+      "WAVE",
+      "TPA"
+    ]
+  },
+  {
+    "abstract_index": 73,
+    "abstract_text": "Longitudinal kinetics of the viral infection biomarker \n3'-deoxy-3',4'-didehydro-cytidine in SARS-CoV-2, influenza A virus and RSV human \nchallenge models.",
+    "entities": [
+      "3'-DEOXY-3',4'-DIDEHYDRO-CYTIDINE"
+    ]
+  },
+  {
+    "abstract_index": 74,
+    "abstract_text": "Mehta R(1), Chekmeneva E(2), Ascough S(1), Wagstaffe H(1), Papargyris L(1), \nGibani M(1), Yuen AHY(2), Valdivia-Garcia M(2), Sands C(2), G\u00f3mez-Romero M(2), \nMills EA(1), Sgro V(1), Slater L(1), Dayananda P(1), Broderick C(1), Xu J(1), \nKaforou M(1), Maslen L(2), Noursadeghi M(3), Pollard AJ(4), Barclay W(1), Takats \nZ(2), Chiu C(5), Sriskandan S(6)(7)(8).",
+    "entities": [
+      "CHEKMENEVA E(2",
+      "SGRO V(1"
+    ]
+  },
+  {
+    "abstract_index": 75,
+    "abstract_text": "Author information:\n(1)Department of Infectious Disease, Imperial College London, London, UK.\n(2)National Phenome Centre, Section of Bioanalytical Chemistry, Department of \nMetabolism, Digestion and Reproduction, Imperial College London, Hammersmith \nHospital Campus, IRDB Building, London, UK.\n(3)Division of Infection and Immunity, University College London, London, UK.\n(4)Oxford Vaccine Group, Department of Paediatrics, and the NIHR Oxford \nBiomedical Research Centre, University of Oxford, Oxford, UK.\n(5)Department of Infectious Disease, Imperial College London, London, UK. \nc.chiu@imperial.ac.uk.\n(6)Department of Infectious Disease, Imperial College London, London, UK. \ns.sriskandan@imperial.ac.uk.\n(7)NIHR Health Protection Research Unit in Healthcare-associated Infection & \nAntimicrobial Resistance, Imperial College London, London, UK. \ns.sriskandan@imperial.ac.uk.\n(8)Centre for Bacterial Resistance Biology, Imperial College London, London, UK. \ns.sriskandan@imperial.ac.uk.",
+    "entities": [
+      "UK",
+      "UK",
+      "UK",
+      "UK",
+      "UK",
+      "UK",
+      "UK",
+      "UK"
+    ]
+  },
+  {
+    "abstract_index": 76,
+    "abstract_text": "3'-deoxy-3',4'-didehydro-cytidine (ddhC) is a recently discovered host biomarker \nfor viral infections, though its temporal kinetics remain unclear. This study \ntests the hypothesis that ddhC is an acute phase reactant, rising shortly after \nviral infection and subsequently falling to baseline. We leveraged the precise \nmonitoring facilitated by human challenge studies to investigate healthy \nparticipants inoculated with SARS-CoV-2, influenza A virus (H3N2), or \nrespiratory syncytial virus (RSV). Using targeted liquid chromatography-tandem \nmass spectrometry, we quantified ddhC concentrations in serial plasma samples \ncollected pre- and post-inoculation. In SARS-CoV-2 and H3N2 influenza A virus \ninfection, but not RSV, ddhC levels peaked at 3-7 days post inoculation and \ndeclined to baseline by days 10-14. This pattern was also observed in \nasymptomatic or paucisymptomatic participants. A comparison of ddhC \nconcentrations with matched timepoint whole blood gene expression revealed a \n",
+    "entities": [
+      "3'-DEOXY-3',4'-DIDEHYDRO-CYTIDINE"
+    ]
+  },
+  {
+    "abstract_index": 80,
+    "abstract_text": "11. Nat Commun. 2025 Jun 20;16(1):5356. doi: 10.1038/s41467-025-60791-5.",
+    "entities": [
+      "JUN"
+    ]
+  },
+  {
+    "abstract_index": 82,
+    "abstract_text": "Kiso M(#)(1), Uraki R(#)(1)(2)(3), Yamayoshi S(1)(2)(3), Kawaoka Y(4)(5)(6)(7).",
+    "entities": [
+      "M(#)(1"
+    ]
+  },
+  {
+    "abstract_index": 90,
+    "abstract_text": "Bhatt AS(1), Go AS(2), Parikh RV(3), Ballance Z(4), Tan TC(4), Marafino BJ(5), \nHu H(6), Mummert M(6), Ambrosy AP(5), Hernandez-Diaz G(6), Fitch R(6), Patel \nS(7), Biering-S\u00f8rensen T(8), Claggett BL(9), Johansen ND(8), Jones A(6), Ku \nIA(7), Solomon SD(9), Vaduganathan M(9), Galper BZ(6), Lee KL(7), Berry NC(10); \nKP-VACCINATE Investigators.",
+    "entities": [
+      "BIERING-S\u00d8RENSEN T(8",
+      "KU",
+      "TAN",
+      "FITCH",
+      "KU"
+    ]
+  },
+  {
+    "abstract_index": 106,
+    "abstract_text": "Lipskaia L(1)(2), Delval L(3), Sencio V(3), Born E(1), Heumel S(3), Houssaini \nA(1), Valentin C(3), Raviola S(1), Deruyter L(3), Angulo FS(3), Gros V(1), \nMarcos E(1), Abid S(1), Goekyildirim M(4), Contreras V(5), Flaman JM(6), Le \nGrand R(5), Le Goffic R(7), Bernard D(6), Adnot S(1)(4), Trottein F(3).",
+    "entities": [
+      "VALENTIN C(3)"
+    ]
+  },
+  {
+    "abstract_index": 107,
+    "abstract_text": "Author information:\n(1)Institut Mondor de Recherche Biom\u00e9dicale (IMRB), FHU SENEC, Univ. Paris-Est \nCr\u00e9teil, INSERM U955, Cr\u00e9teil, France.\n(2)D\u00e9partement de Physiologie-Explorations Fonctionnelles and FHU SENEC, H\u00f4pital \nHenri Mondor, AP-HP, Cr\u00e9teil, France.\n(3)U1019-UMR 9017-CIIL-Center for Infection and Immunity of Lille, Univ. Lille, \nCNRS, INSERM, CHU Lille, Institut Pasteur de Lille, Lille, France.\n(4)Institute for Lung Health, Justus Liebig University, Giessen, Germany.\n(5)Center for Immunology of Viral, Auto-Immune, Hematological and Bacterial \nDiseases (IMVA-HB/IDMIT), Universit\u00e9 Paris-Saclay, Inserm, CEA, \nFontenay-aux-Roses, France.\n(6)Equipe Labellis\u00e9e la Ligue Contre le Cancer, Centre de Recherche en \nCanc\u00e9rologie de Lyon, Inserm U1052, CNRS UMR 5286, Centre L\u00e9on B\u00e9rard, \nUniversit\u00e9 de Lyon, Lyon, France.\n(7)Institut National de Recherche Pour l'Agriculture, l'Alimentation et \nl'Environnement UR892, UVSQ, VIM, Universit\u00e9 Paris-Saclay, Jouy-en-Josas, \nFrance.",
+    "entities": [
+      "CEA",
+      "VIM",
+      "UMR"
+    ]
+  },
+  {
+    "abstract_index": 108,
+    "abstract_text": "Influenza A virus (IAV) infection causes acute and long-term lung damage. Here, \nwe used immunostaining, genetic, and pharmacological approaches to determine \nwhether IAV-induced cellular senescence causes prolonged alterations in lungs. \nMice infected with a sublethal dose of H1N1p2009 exhibited cellular senescence, \nas evidenced by increased pulmonary expression of p16, p21, \u03b2-galactosidase and \nthe DNA damage marker gamma-H2A.X. Cellular senescence began 4\u2009days \npost-infection (dpi) in the bronchial epithelium, then spread to the lung \nparenchyma by 7 and 28\u2009dpi (long after viral clearance), and then declined by \n90\u2009dpi. At 28\u2009dpi, the lungs showed severe remodeling with structural bronchial \nand alveolar lesions, abrasion of the airway epithelium, and pulmonary emphysema \nand fibrotic lesions that persisted up to 90\u2009dpi. In mice and nonhuman primates, \npersistence of senescent cells in the bronchial wall on 28 dpi was associated \nwith abrasion of the airway epithelium. In p16-ATTAC",
+    "entities": [
+      "P16",
+      "P21",
+      "\u0392-GALACTOSIDASE",
+      "SUBLETHAL"
+    ]
+  },
+  {
+    "abstract_index": 119,
+    "abstract_text": "Laenen A(1), Flanagan S(2), Hough G(2), Snoeys J(1), Cuyckens F(1), Mannens \nG(1), Harris S(3), Ong V(4).",
+    "entities": [
+      "CUYCKENS F(1"
+    ]
+  },
+  {
+    "abstract_index": 121,
+    "abstract_text": "CD388 is a novel drug-Fc conjugate designed to function as a long-acting \nantiviral drug by inhibiting proliferation of the influenza virus. This action \nresults from a dimeric form of zanamivir, a neuraminidase inhibitor, conjugated \nto an Fc fragment of recombinant human IgG1 through a noncleavable polyethylene \nglycol-based linker. In this study, we aimed to demonstrate that, although \nsimilar to monoclonal antibody-based molecules, CD388 is distinct in that it \nmaintains stability in vivo for an extended period with minimal \nbiotransformation and achieves prolonged exposure in the lungs, the intended \nsite of therapeutic action. For this purpose, rats received a single \nsubcutaneous administration of 146 mg/kg (655 \u03bcCi/kg) radiolabeled CD388 which \nresulted in a maximal plasma concentration at 24 hours and a terminal half-life \nof 190 hours. Drug-related radioactivity recovery in urine and feces over a \n28-day period was 61% and 15% of the dose, respectively, with a total recovery ",
+    "entities": [
+      "ZANAMIVIR"
+    ]
+  },
+  {
+    "abstract_index": 123,
+    "abstract_text": "DOI: 10.1016/j.dmd.2025.100103\nPMID: 40540979",
+    "entities": [
+      "40540979"
+    ]
+  },
+  {
+    "abstract_index": 133,
+    "abstract_text": "18. Vaccine. 2025 Jun 19;61:127361. doi: 10.1016/j.vaccine.2025.127361. Online\nahead  of print.",
+    "entities": [
+      "JUN 19;61:127361"
+    ]
+  },
+  {
+    "abstract_index": 135,
+    "abstract_text": "Mishina M(1), Cao W(2), Ende Z(3), Sharma SS(2), Ray SD(2), Kumari R(4), Kumar \nA(2), Shanmugasundaram U(2), Bohannon CD(3), Ranjan P(2), Chang J(2), Carney \nP(2), Stevens J(2), Levine MZ(2), Kim S(2), Wesley M(5), Ball S(6), Pando MJ(7), \nDobin S(7), Knight PR(8), Varadarajan R(9), Thompson M(2), Dawood FS(2), Naleway \nAL(10), Gaglani M(7), Gangappa S(2), Sambhara S(11).",
+    "entities": [
+      "CAO W(2"
+    ]
+  },
+  {
+    "abstract_index": 136,
+    "abstract_text": "Author information:\n(1)Influenza Division, Centers for Disease Control and Prevention, Atlanta, GA, \nUSA. Electronic address: vvn6@cdc.gov.\n(2)Influenza Division, Centers for Disease Control and Prevention, Atlanta, GA, \nUSA.\n(3)Influenza Division, Centers for Disease Control and Prevention, Atlanta, GA, \nUSA; Oak Ridge Institute for Science and Education (ORISE), CDC Fellowship \nProgram, Oak Ridge, TN, USA.\n(4)Influenza Division, Centers for Disease Control and Prevention, Atlanta, GA, \nUSA; Department of Anesthesiology, Jacobs School of Medicine and Biomedical \nSciences, State University of New York at Buffalo, Buffalo, NY, USA.\n(5)Abt Associates, 2200 Century Pkwy NE Ste 950, Atlanta, GA, USA.\n(6)Westat, 1600 Research Blvd, Rockville, MD, USA.\n(7)Baylor Scott & White Health, Baylor College of Medicine - Temple, and Texas A \n& M University College of Medicine, Temple, TX, USA.\n(8)Department of Anesthesiology, Jacobs School of Medicine and Biomedical \nSciences, State University of New",
+    "entities": [
+      "GA",
+      "GA",
+      "GA",
+      "TN",
+      "GA",
+      "GA",
+      "TN",
+      "NE"
+    ]
+  },
+  {
+    "abstract_index": 140,
+    "abstract_text": "Conflict of interest statement: Declaration of competing interest The authors \ndeclare the following financial interests/personal relationships which may be \nconsidered as potential competing interests: A. L. N. received funding from \nPfizer for an unrelated study. M. G. received funding from CDC with Ambulatory \nUS Flu VE Network and HAIVEN (Hospitalized Adult Influenza Vaccine Effectiveness \nNetwork), outside the submitted work. M. G. received support from \nMedImmune/AstraZeneca for ICILE study, FDA required post-marketing LAIV4 \neffectiveness study in children from 2013 to 2016, outside the submitted work. \nAll other authors report no potential conflicts. Conflicts that the editors \nconsider relevant to the content of the manuscript have been disclosed.",
+    "entities": [
+      "MEDIMMUNE/ASTRAZENECA"
+    ]
+  },
+  {
+    "abstract_index": 157,
+    "abstract_text": "Mohr S(1), Schattenberg C(2), Utesch T(2), Sawczyc H(1), Chevelkov V(1), Lange \nS(1), Kozuch J(3), Sun H(2)(4), Lange A(1)(5).",
+    "entities": [
+      "CHEVELKOV V(1"
+    ]
+  },
+  {
+    "abstract_index": 158,
+    "abstract_text": "Author information:\n(1)Research Unit Molecular Biophysics, Leibniz Forschungsinstitut f\u00fcr Molekulare \nPharmakologie (FMP), 13125 Berlin, Germany.\n(2)Research Unit Structural Chemistry and Computational Biophysics, Leibniz \nForschungsinstitut f\u00fcr Molekulare Pharmakologie (FMP), 13125 Berlin, Germany.\n(3)Experimental Molecular Biophysics, Physics Department, Freie Universit\u00e4t \nBerlin, 14195 Berlin, Germany.\n(4)Institut f\u00fcr Chemie, Strukturelle Chemische Biologie und Cheminformatik, \nTechnische Universit\u00e4t Berlin, 10623 Berlin, Germany.\n(5)Institut f\u00fcr Biologie, Humboldt-Universit\u00e4t zu Berlin, 10115 Berlin, Germany.",
+    "entities": [
+      "FMP",
+      "FMP"
+    ]
+  },
+  {
+    "abstract_index": 159,
+    "abstract_text": "The influenza A M2 protein is an acid-activated proton channel and an \nestablished pharmaceutical target for antiflu drugs. Here, we studied the \nconductance domain of the tetrameric M2 channel (construct 18-60) using \nproton-detected solid-state NMR under native-like conditions in lipid bilayers. \nWe obtained results at different pH values relevant to the virus life cycle: pH \n7.8 (nonconducting, closed), pH 6.0 (opening), and pH 4.5 (conducting, fully \nopen). In the closed state at pH 7.8, we detected two sets of resonances of the \nfunctionally important side chain of H37. Employing quantum mechanics/molecular \nmechanics (QM/MM) simulations, we assigned them to hydrogen-bonded and free H37 \nside chains occurring in varying ratios in the tetrameric arrangement. \nAdditionally, some backbone signals also appear twice, suggesting conformational \nheterogeneity. The arrangement appears rather rigid, explaining the \nnonconducting nature of the channel. Lowering the pH to 6.0 leads to increa",
+    "entities": [
+      "INCREA"
+    ]
+  },
+  {
+    "abstract_index": 169,
+    "abstract_text": "Kwok WC(1), Leung ISH(2), Ho JCM(1), Tsui CK(1), Lam DCL(1), Ip MSM(1), To \nKKW(3), Yap DYH(4).",
+    "entities": [
+      "LAM DCL(1"
+    ]
+  },
+  {
+    "abstract_index": 170,
+    "abstract_text": "Author information:\n(1)Division of Respiratory Medicine, Department of Medicine, The University of \nHong Kong, Queen Mary Hospital, Pokfulam, Hong Kong SAR.\n(2)Department of Statistics, The Chinese University of Hong Kong, Shatin, New \nTerritories, Hong Kong SAR.\n(3)Department of Microbiology, School of Clinical Medicine, Li Ka Shing Faculty \nof Medicine, The University of Hong Kong, Pokfulam, Hong Kong SAR.\n(4)Division of Nephrology, Department of Medicine, The University of Hong Kong, \nQueen Mary Hospital, Pokfulam, Hong Kong SAR.",
+    "entities": [
+      "LI"
+    ]
+  },
+  {
+    "abstract_index": 171,
+    "abstract_text": "INTRODUCTION: Respiratory syncytial virus (RSV) and influenza virus are \nimportant respiratory viruses. Although RSV vaccines have been developed and \nrecommended for patients aged \u2265 60, there is limited data on the clinical impact \namong the non-elderly population. It is also important to know the patient \nsubgroups that are at risk of complications from RSV infections.\nMETHODS: We conducted a territory-wide retrospective study on adults \nhospitalized for RSV or influenza virus infection between 1/1/2016 and 6/30/2023 \nin Hong Kong. The in-patient mortality, severe respiratory failure (SRF), \nsecondary bacterial pneumonia, and acute kidney injury (AKI) were compared. \nSubgroup analyses were performed in different age groups. The risk factors for \nmortality and serious respiratory outcomes were assessed.\nRESULTS: A total of 41,206 and 3565 patients were hospitalized for influenza and \nRSV infections. Patients with RSV infection showed a significantly higher risk \nof in-patient mortalit",
+    "entities": [
+      "SRF"
+    ]
+  },
+  {
+    "abstract_index": 176,
+    "abstract_text": "Screening kinase inhibitors identifies MELK as a prime target against influenza \nvirus infections through inhibition of viral mRNA splicing.",
+    "entities": [
+      "MELK"
+    ]
+  },
+  {
+    "abstract_index": 179,
+    "abstract_text": "Influenza epidemics represent a significant threat to global public health, \nprimarily caused by the influenza viruses A and B. Although antiviral drugs \ntargeting the influenza virus, such as zanamivir and oseltamivir, are clinically \navailable, the emergence of virus evolution and drug resistance necessitates the \ndevelopment of host-directed therapies. Protein kinases are essential components \nof host signaling pathways, including the orchestration of virus-host \ninteractions. By screening a library of kinase inhibitors, we identified that \nOTS167, a pharmacological inhibitor of maternal embryonic leucine zipper kinase \n(MELK), strongly inhibits the infections caused by multiple influenza virus \nsubtypes in cell culture. This antiviral activity was further confirmed by \ntreatment with another MELK pharmacological inhibitor, MELK-8a, and \nsiRNA-mediated MELK gene silencing. In mice challenged with the influenza A \nvirus, treatment with OTS167 inhibited both viral replication and lung",
+    "entities": [
+      "MELK",
+      "MELK",
+      "MELK",
+      "ZANAMIVIR",
+      "OSELTAMIVIR",
+      "LEUCINE"
+    ]
+  },
+  {
+    "abstract_index": 186,
+    "abstract_text": "Author information:\n(1)School Public Health, Zhejiang Chinese Medicine University, Hangzhou, China.\n(2)Zhongnan Hospital of Wuhan University, Wuhan, China.\n(3)Faculty of Humanities and Social Sciences, Macau Polytechnic University, \nMacau, China.\n(4)School of Humanities and Management, Zhejiang Chinese Medical University, \nHangzhou, China.\n(5)School of Mathematics, University of Edinburgh, Edinburgh, United Kingdom.\n(6)Department of Biostatistics, Brown University, Providence, RI, United States.\n(7)The 960th Hospital of the PLA Joint Logistics Support Force, Jinan, Shandong, \nChina.\n(#)Contributed equally",
+    "entities": [
+      "PLA"
+    ]
+  },
+  {
+    "abstract_index": 199,
+    "abstract_text": "27. Infect Dis Poverty. 2025 Jun 20;14(1):52. doi: 10.1186/s40249-025-01323-7.",
+    "entities": [
+      "JUN"
+    ]
+  },
+  {
+    "abstract_index": 201,
+    "abstract_text": "Deng X(#)(1)(2), Liu J(#)(3), Wang M(#)(1), Chen N(1), Hao F(1), Yang J(1)(4), \nZhou M(5), Yu H(6)(7).",
+    "entities": [
+      "M(#)(1",
+      "YU"
+    ]
+  },
+  {
+    "abstract_index": 203,
+    "abstract_text": "BACKGROUND: The seasonal cycle of the influenza virus causes substantial \nmorbidity and mortality globally. The impact of severe acute respiratory \nsyndrome coronavirus 2 (SARS-CoV-2) on the circulation of influenza viruses can \ninfluence influenza-associated excess mortality. Given the few studies that have \nexplored this topic, the objective of this study was to evaluate \ninfluenza-associated excess mortality in the Chinese mainland from 2012 to 2021 \nand quantify the changes from 2020 to 2021 compared with 2012-2019.\nMETHODS: Using data from national influenza surveillance report and disease \nsurveillance points, we fitted a generalized additive model on all-cause (AC), \npneumonia & influenza (P&I), and respiratory (R) mortality rates. In this model, \nwe included data of influenza activity (A/H1N1, A/H3N2 and B), temperature, \nabsolute humidity, the COVID-19 pandemic, and time trends. The excess mortality \nwas estimated by subtracting the fitted baseline mortality from the predicted",
+    "entities": [
+      "B"
+    ]
+  },
+  {
+    "abstract_index": 205,
+    "abstract_text": "DOI: 10.1186/s40249-025-01323-7\nPMCID: PMC12180205\nPMID: 40537833",
+    "entities": [
+      "PMC12180205"
+    ]
+  },
+  {
+    "abstract_index": 206,
+    "abstract_text": "Conflict of interest statement: Declarations. Ethics approval and consent to \nparticipate: The influenza data from NIC weekly reports and mortality data from \nDSP surveillance are national surveillance, which already passed ethical \ninvestigation or proved to be of exemption. This study only involved identified \naggregated data, hence further ethical approval was not required. Consent for \npublication: All authors acknowledge the submission and approve the manuscript \nfor publication. Competing interests: HY received research funding from Sanofi \nPasteur to support this study. The author also received funding from \nGlaxoSmithKline, Yichang HEC Changjiang Pharmaceutical Company, Shanghai Roche \nPharmaceutical Company, and SINOVAC Biotech Ltd, which were not related to this \nstudy. Hongjie Yu is an editorial board member of the journal Infectious \nDiseases of Poverty. He was not involved in the peer-review or handling of the \nmanuscript. All the other authors declare that they have no co",
+    "entities": [
+      "SINOVAC",
+      "NIC",
+      "DSP",
+      "GLAXOSMITHKLINE",
+      "HEC",
+      "YU"
+    ]
+  },
+  {
+    "abstract_index": 209,
+    "abstract_text": "Velazquez EM(1), Basu Thakur P(2)(3), Brock N(2), Maines TR(2), Belser JA(4).",
+    "entities": [
+      "N(2"
+    ]
+  },
+  {
+    "abstract_index": 210,
+    "abstract_text": "Author information:\n(1)Comparative Medicine Branch, Division of Core Laboratory Services and \nResponse, Centers for Disease Control and Prevention, Atlanta, GA, USA.\n(2)Immunology and Pathogenesis Branch, Influenza Division, Centers for Disease \nControl and Prevention, Atlanta, GA, USA.\n(3)Graduate Division of Biological and Biomedical Sciences, Emory University, \nAtlanta, GA, USA.\n(4)Immunology and Pathogenesis Branch, Influenza Division, Centers for Disease \nControl and Prevention, Atlanta, GA, USA. jbelser@cdc.gov.",
+    "entities": [
+      "GA",
+      "GA",
+      "GA",
+      "GA"
+    ]
+  },
+  {
+    "abstract_index": 211,
+    "abstract_text": "The ferret has been widely used to study both the pathogenicity and the \ntransmissibility of respiratory viral infections, but little is known about how \nhost-associated microbial communities alter disease susceptibility owing to the \nlack of a validated model. Here, we compared the safety of injectable versus \noral broad-spectrum antibiotics and their efficacy in reducing culturable \nbacteria from the upper respiratory tract of ferrets before an influenza A virus \nchallenge. Both injectable and oral antibiotic treatment led to drastic \nreductions in cultivable bacteria from nasal wash specimens when assessed after \n7\u2009days of ongoing treatment. Even when extended to 14\u2009days, there were few \nadverse events noted and no clinically significant bloodwork changes. During \nchallenge with either a high-dose or low-dose A(H1N1)pdm09 influenza A virus \ninoculum, all animals became productively infected and had generally similar \nviral titers and clinical measurements, regardless of antibiotic p",
+    "entities": [
+      "HIGH-DOSE",
+      "LOW-DOSE"
+    ]
+  },
+  {
+    "abstract_index": 218,
+    "abstract_text": "Author information:\n(1)EPSRC & MRC Centre for Doctoral Training in Mathematics for Real-World \nSystems, Mathematics Institute, University of Warwick, Coventry, UK.\n(2)Zeeman Institute for Systems Biology & Infectious Disease Epidemiology \nResearch, Mathematics Institute and School of Life Sciences, University of \nWarwick, Coventry, UK.\n(3)Civic Health Innovation Labs and Institute of Population Health, University \nof Liverpool, Liverpool, UK.\n(4)NIHR Health Protection Research Unit in Gastrointestinal Infections, \nUniversity of Liverpool, Liverpool, UK.",
+    "entities": [
+      "UK",
+      "UK",
+      "UK",
+      "UK"
+    ]
+  },
+  {
+    "abstract_index": 219,
+    "abstract_text": "During infectious disease outbreaks, humans often base their decision to adhere \nto an intervention strategy on individual choices and opinions. However, due to \ndata limitations and inference challenges, infectious disease models usually \nomit these variables. We constructed a compartmental, deterministic \nSusceptible-Exposed-Infectious-Recovered (SEIR) disease model that includes a \nbehavioural function with parameters influencing intervention uptake. The \nbehavioural function accounted for an initial subpopulation opinion towards an \nintervention, their outbreak information awareness sensitivity and the extent to \nwhich they are swayed by the real-time intervention effectiveness information. \nApplying the model to vaccination uptake and three human pathogens-pandemic \ninfluenza, SARS-CoV-2 and Ebola virus-we explored through model simulation how \nthese intervention adherence decision parameters and behavioural heterogeneity \nimpacted epidemiological outcomes. From our model simulati",
+    "entities": [
+      "SIMULATI"
+    ]
+  },
+  {
+    "abstract_index": 221,
+    "abstract_text": "DOI: 10.1098/rsos.241964\nPMCID: PMC12173493\nPMID: 40535936",
+    "entities": [
+      "PMC12173493"
+    ]
+  },
+  {
+    "abstract_index": 223,
+    "abstract_text": "30. Lancet Reg Health Am. 2025 Jun 5;47:101143. doi: 10.1016/j.lana.2025.101143. \neCollection 2025 Jul.",
+    "entities": [
+      "REG"
+    ]
+  },
+  {
+    "abstract_index": 233,
+    "abstract_text": "Gao N(1)(2), Yin J(1), Niu N(1), Hao W(1)(2), Chen X(1), Yang T(3).",
+    "entities": [
+      "YIN J(1"
+    ]
+  },
+  {
+    "abstract_index": 237,
+    "abstract_text": "DOI: 10.3389/fcimb.2025.1593818\nPMCID: PMC12174430\nPMID: 40535545 [Indexed for MEDLINE]",
+    "entities": [
+      "PMC12174430"
+    ]
+  },
+  {
+    "abstract_index": 242,
+    "abstract_text": "Author information:\n(1)Laboratoire de Math\u00e9matiques de Besan\u00e7on, Universit\u00e9 de Franche-Comt\u00e9, \nUMR-CNRS 6623, 16 route de GRAY, 25030, Besan\u00e7on, France.\n(2)Laboratoire Chrono-environnement, Universit\u00e9 de Franche-Comt\u00e9, UMR-CNRS 6249, \n16 route de GRAY, 25030, Besan\u00e7on, France.\n(3)Centre-Hospitalier Universitaire de Besan\u00e7on, Boulevard A. Fleming, Besan\u00e7on, \nFrance.",
+    "entities": [
+      "25030",
+      "25030"
+    ]
+  },
+  {
+    "abstract_index": 243,
+    "abstract_text": "Understanding effector and memory immune responses against influenza A virus \n(IAV) and severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) \ninfections and re-infections is extremely important, given that they are now \nendemic in the community. The goal of this study is to investigate the role of \nmemory cells and antibodies in the immune responses against IAV and SARS-CoV-2 \nre-infections. To this end, we adapt a previously-published within-host \nmathematical model (Sadria & Layton, 2021) for the primary immune response \nagainst SARS-CoV-2 infections, by including two types of memory immune cells, \ni.e., memory CD8+ T-cells and memory B-cells, and by parametrising the new model \nwith values specific to the two viruses. We first investigate the long-term \ndynamics of the model by identifying the virus-free steady states and studying \nthe conditions that ensure the stability of these states. Then, we investigate \nthe transient dynamics of this in-host model by simulating differ",
+    "entities": [
+      "CD8"
+    ]
+  },
+  {
+    "abstract_index": 245,
+    "abstract_text": "DOI: 10.1016/j.idm.2024.09.009\nPMCID: PMC12173825\nPMID: 40534775",
+    "entities": [
+      "PMC12173825"
+    ]
+  },
+  {
+    "abstract_index": 249,
+    "abstract_text": "Hull BP(1), Hendry A(1), Beard F(1)(2), Dey A(1)(3).",
+    "entities": [
+      "HENDRY A(1"
+    ]
+  },
+  {
+    "abstract_index": 255,
+    "abstract_text": "Abu-Helalah M(1)(2), Gharibeh T(3), Al-Hanaktah M(4), Alshraideh H(5), Darweesh \nR(6), Alshurman M(7), Al Mughrabi F L(8), Al Mughrabi F Y(8), Ghanem N(6).",
+    "entities": [
+      "AL-HANAKTAH M(4",
+      "AL",
+      "AL"
+    ]
+  },
+  {
+    "abstract_index": 256,
+    "abstract_text": "Author information:\n(1)Department of Family and Community Medicine, Faculty of Medicine, Jordan \nUniversity, 11942, Amman, Jordan, Amman, Jordan.\n(2)Public Health Institute, The University of Jordan, 11942, Amman, Jordan.\n(3)Department of Medicine, Faculty of Medicine, University of Jordan, 11942, \nAmman, Jordan.\n(4)Faculty of Medicine, Jordan University, 11942,, Amman, Jordan.\n(5)Industrial Engineering Department, Jordan University of Science and \nTechnology, 22110, Irbid, Jordan.\n(6)Department of Pediatrics, King Hussein Cancer Foundation and Center, 11937, \nAmman, Jordan.\n(7)Faculty of Medicine, Jordan University of Science and Technology, 21110, \nIrbid, Jordan.\n(8)Faculty of medicine, Mutah University, 61710, Al Karak, Jordan.",
+    "entities": [
+      "AL"
+    ]
+  },
+  {
+    "abstract_index": 259,
+    "abstract_text": "35. Avian Pathol. 2025 Jun 19:1-13. doi: 10.1080/03079457.2025.2507023. Online\nahead  of print.",
+    "entities": [
+      "JUN 19:1-13"
+    ]
+  },
+  {
+    "abstract_index": 263,
+    "abstract_text": "Eighty, 1-day-old (DO) broiler chicks and 80 1-DO male layer chicks were \nexperimentally infected with two isolates of fowl adenovirus D (FAdV-D) serotype \n2 isolated from broiler chickens suffering inclusion body hepatitis (IBH) \n(accession numbers ON603311 and ON603320). Clinical observation was performed up \nto 28-DO, and samples from the liver, pancreas, kidneys, spleen, thymus, and \nbursa of Fabricius were collected for histopathological examination. \nFurthermore, FAdV-D viral shedding was tested up to 21DO. Serological response \nto IBH (FAdV-D) through enzyme-linked immunosorbent assay (ELISA) and blood \nbiochemical analysis, as well as polymerase chain reaction (PCR) testing for \nsome innate immune response parameters (interleukins and cytokines) to IBH were \napplied. Also, immune response of chicks to avian influenza and Newcastle \ndisease vaccines was evaluated using the haemagglutination inhibition (HI) test. \nNo mortality was observed following experimental infection of eith",
+    "entities": [
+      "INTERLEUKINS"
+    ]
+  },
+  {
+    "abstract_index": 267,
+    "abstract_text": "Lani\u00e8ce Delaunay C(1), Nunes B(1), Monge S(2), de Lange M(3), T\u00fari G(4), Machado \nA(5), Latorre-Margalef N(6), Mlinari\u0107 I(7), Lazar M(8), Botella Rocamora P(9), \nErdwiens A(10), S\u00e8ve N(11), Domegan L(12), Mart\u00ednez-Baz I(13)(14), Hooiveld \nM(15), Oroszi B(4), Guiomar R(16), Sperk M(6), Kure\u010di\u0107 Filipovi\u0107 S(7), Pascu \nC(8), Linares Dopido JA(17), D\u00fcrrwald R(18), Rameix-Welti MA(19)(20)(21), \nMcKenna A(12), Castilla J(13)(14), van Hagen C(3), Knol M(3), Bacci S(22), \nKaczmarek M(22), Kissling E(1); VEBIS Primary Care Vaccine Effectiveness Group.",
+    "entities": [
+      "NUNES B(1"
+    ]
+  },
+  {
+    "abstract_index": 274,
+    "abstract_text": "Liu S(1), Li Y(2)(3), Peng B(1), Ni S(2), Wang S(2), Zhu Q(2), Li H(2), Yang \nQ(4), Zhang H(1), Pan P(1), Lin J(2), Yu Y(1)(5), Zhang Z(4), Du Y(2), Chen \nW(1)(5).",
+    "entities": [
+      "LI",
+      "NI",
+      "LI",
+      "YU",
+      "DU"
+    ]
+  },
+  {
+    "abstract_index": 276,
+    "abstract_text": "The PAN endonuclease inhibitor baloxavir marked a significant advancement in \ninfluenza treatment. Herein, we reported the development of PAN inhibitors \nthrough structural simplification of baloxavir\u0300s tricyclic system coupled with \nstrategic incorporation of a spirocyclic architecture, which aims to construct a \nnew metal-binding pharmacophore with distinct three-dimensional features. Lead \n39-(S) was identified and exhibited nanomolar potency against influenza virus \npolymerase complexes (IC50 = 17.4 nM), which was mechanistically attributed to \nPAN endonuclease inhibition. Furthermore, 39-(S) demonstrated robust antiviral \nactivities against multiple current and different influenza virus strains while \nshowing minimal cytotoxicity in MDCK cells, ensuring an exceptional selectivity \nindex of more than 2.4 \u00d7 105 during antiviral treatment. Additionally, both \n39-(S) and its prodrug 41 significantly suppressed viral replication in an \nA/WSN/33 infected mouse model with efficacy profil",
+    "entities": [
+      "PAN ENDONUCLEASE INHIBITOR",
+      "PAN ENDONUCLEASE INHIBITOR BALOXAVIR",
+      "PAN",
+      "PAN"
+    ]
+  },
+  {
+    "abstract_index": 280,
+    "abstract_text": "Fr\u00f6bert O(1), Pedersen IB(2), Hjelholt AJ(3), Erikstrup C(4), Cajander S(5).",
+    "entities": [
+      "FR\u00d6BERT O(1",
+      "ERIKSTRUP"
+    ]
+  },
+  {
+    "abstract_index": 288,
+    "abstract_text": "Whitehouse ER(1), Elish P(1), Kureta E(2), Kochinski D(3), Plavsa D(4), \nChakhunashvili G(5), Kryeziu B(6), Abdyldaeva S(7), Ruiz MAS(8), Cohuet S(8), \nHumphreys J(8), Mersini K(9)(10), Artemchuk O(11), Stosic M(4), Tarkhan-Mouravi \nO(5), Kalaveshi A(6), Otorbaeva D(7), Stavridis K(3), Bino S(2)(10), Widdowson \nMA(11), Leidman E(1), Finci I(11), Katz MA(11).",
+    "entities": [
+      "KURETA E(2"
+    ]
+  },
+  {
+    "abstract_index": 290,
+    "abstract_text": "BACKGROUND: Updated regional data on COVID-19 epidemiology and vaccination can \ninform vaccine policies and implementation strategies.\nMETHODS: We used surveillance data on patients hospitalized from the European \nSARI Vaccine Effectiveness (EuroSAVE) network to describe COVID-19 epidemiology \nand COVID-19 vaccine uptake among adults hospitalized with severe acute \nrespiratory infection (SARI) in six middle-income countries and areas (CAs) in \nthe WHO European region during 2022-2024. For SARI patients, we collected data \non demographics, comorbidities, vaccination status, and hospital course, and a \nrespiratory specimen, which was tested for SARS-CoV-2 by RT-PCR. In October \n2024, we surveyed national public health institute staff on national COVID-19 \nvaccine guidelines and availability.\nRESULTS: Of SARI patients, 833/3982 (20.9%) and 367/3752 (9.8%) tested positive \nfor SARS-CoV-2 during May 2022-April 2023 and May 2023-April 2024, respectively. \nOf COVID-19 patients, 857 (71.4%) we",
+    "entities": [
+      "CAS"
+    ]
+  },
+  {
+    "abstract_index": 294,
+    "abstract_text": "40. J Hosp Infect. 2025 Jun 16:S0195-6701(25)00173-2. doi: \n10.1016/j.jhin.2025.05.023. Online ahead of print.",
+    "entities": [
+      "JUN 16:S0195"
+    ]
+  },
+  {
+    "abstract_index": 297,
+    "abstract_text": "Author information:\n(1)Department of Medical Microbiology and Infectious Diseases, Erasmus MC \nUniversity Medical Center, Rotterdam, The Netherlands.\n(2)Department of Medical Microbiology and Infection Prevention, University of \nGroningen, University Medical Center Groningen, Groningen, The Netherlands.\n(3)Department of Viroscience, Erasmus MC University Medical Center, Rotterdam, \nThe Netherlands.\n(4)Department of LUCID- Medical Microbiology and Infection Prevention, Leiden \nUniversity Medical Center, Leiden, The Netherlands.\n(5)Department of Medical Microbiology and Infection Prevention, Amsterdam \nUniversity Medical Centers, Amsterdam, The Netherlands.\n(6)Centre for Infectious Disease Control, The National Institute for Public \nHealth and the Environment (RIVM), Bilthoven, The Netherlands.\n(7)Department of Medical Microbiology and Infectious Diseases, Erasmus MC \nUniversity Medical Center, Rotterdam, The Netherlands. Electronic address: \na.voorintholt@erasmusmc.nl.\n(8)Department of ",
+    "entities": [
+      "LEIDEN"
+    ]
+  },
+  {
+    "abstract_index": 306,
+    "abstract_text": "Airborne viruses, such as SARS-CoV-2, influenza, and potentially emerging avian \ninfluenza, are a major cause of disease spread. Airborne disease outbreaks have \nincreased by 35 times in the past 20 years. These viruses are particularly a \nconcern for immunocompromised individuals worldwide. ActivAir is a patented \nnovel reusable personal protection device designed to provide a pathogen-free \npersonal air supply. Ambient air is passed under UVC light inside a small, \nenclosed chamber before being released as a gentle breeze over the face of the \nuser. Feasibility tests with a prototype disinfection chamber of the device \nshowed a 99.99% efficiency in a single-pass deactivation of aerosolized Phi X \n174 bacteriophage, and over 96% efficiency in deactivating aerosolized MS2 \nbacteriophage, both are known surrogates for SARS-COV-2, influenza, and other \nairborne viruses. High-efficiency UVC LEDs consume low enough energy to make \nthis battery-powered device wearable and easy to use, lasti",
+    "entities": [
+      "PHI X"
+    ]
+  },
+  {
+    "abstract_index": 314,
+    "abstract_text": "Seasonal influenza causes on average 425,000 hospitalizations and 32,000 deaths \nper year in the United States. Forecasts of influenza-like illness (ILI) - a \nsurrogate for the proportion of patients infected with influenza - support \npublic health decision making. The goal of an ensemble forecast of ILI is to \nincrease accuracy and calibration compared to individual forecasts and to \nprovide a single, cohesive prediction of future influenza. However, an ensemble \nmay be composed of models that produce similar forecasts, causing issues with \nensemble forecast performance and non-identifiability. To improve upon the above \nissues we propose a novel Cluster-Aggregate-Pool or 'CAP' ensemble algorithm \nthat first groups together individual forecasts into clusters, aggregates \nforecasts that belong to the same cluster into a single forecast (called a \ncluster forecast), and then pools together cluster forecasts via a linear pool. \nWe evaluated this algorithm on a benchmark dataset of 7 seas",
+    "entities": [
+      "CAP"
+    ]
+  },
+  {
+    "abstract_index": 319,
+    "abstract_text": "Chrysanthemum zawadskii ethanol extract inhibits the replication of \nalpha-coronavirus and beta-coronavirus.",
+    "entities": [
+      "CHRYSANTHEMUM ZAWADSKII ETHANOL EXTRACT"
+    ]
+  },
+  {
+    "abstract_index": 322,
+    "abstract_text": "Coronavirus can induce various diseases, from mild common cold to severe \nCOVID-19. Coronavirus can be continuously prevalent, similar to the influenza \nvirus, due to its frequent mutation of the RNA genome. Therefore, diverse \nmethods are required to treat coronavirus-related diseases. Chrysanthemum \nzawadskii, found in Asian countries including Korea, has been traditionally used \nto treat various diseases, including cough, pneumonia, and common cold. However, \nthe antiviral effects of Chrysanthemum zawadskii have not been reported yet. \nHere, we demonstrated that Chrysanthemum zawadskii ethanol extract (CZE) \ntreatment interferes with the replication of alpha-coronavirus (HCoV-229E) and \nbeta-coronavirus (HCoV-OC43). CZE treatment ameliorates beta-coronavirus-induced \ncytotoxicity and reduces plaque formation. CZE treatment inhibits the \ncoronavirus protein and RNA expression, indicating CZE inhibits coronavirus \nreplication. HPLC analysis showed that CZE contains many antiviral comp",
+    "entities": [
+      "CHRYSANTHEMUM ZAWADSKII ETHANOL EXTRACT",
+      "CZE",
+      "CZE",
+      "CZE",
+      "CZE",
+      "CZE"
+    ]
+  },
+  {
+    "abstract_index": 327,
+    "abstract_text": "Retraction: Clinical impact of monocyte distribution width and \nneutrophil-to-lymphocyte ratio for distinguishing COVID-19 and influenza from \nother upper respiratory tract infections: A pilot study.",
+    "entities": [
+      "NEUTROPHIL-TO-LYMPHOCYTE"
+    ]
+  },
+  {
+    "abstract_index": 333,
+    "abstract_text": "Renzi E(1), Panattoni N(1), Di Simone E(1), Riccio M(1), Conti A(2), Albanesi \nB(3), Luciani M(4), Fabrizi D(4), Locatelli G(4), Ausili D(4), Clari M(3), De \nVito C(1), Massimi A(1).",
+    "entities": [
+      "AUSILI D(4",
+      "DI"
+    ]
+  },
+  {
+    "abstract_index": 345,
+    "abstract_text": "Tanriover MD(1), Azap A(2), Cakir Edis E(3), Ozger HS(4), Pullukcu H(5), \nSonmezer MC(6), Dursun OU(7), Merter S(7), Sayiner A(8).",
+    "entities": [
+      "MD(1"
+    ]
+  },
+  {
+    "abstract_index": 354,
+    "abstract_text": "BACKGROUND: Educational attainment level (EAL) is an indicator of socioeconomic \nstatus and has been shown to be inversely related with adverse health outcomes. \nHowever, the association between EAL and risk of clinical outcomes in high-risk \npatients with cardiovascular disease has not been extensively investigated.\nMETHODS: In the INVESTED (Influenza Vaccine to Effectively Stop Cardio Thoracic \nEvents and Decompensated Heart Failure) trial, patients with recent heart \nfailure or myocardial infarction hospitalization were randomized 1:1 to \nhigh-dose trivalent or standard-dose quadrivalent influenza vaccine from \nSeptember 2016 to January 2019. We examined the association between EAL and risk \nof clinical outcomes for each participant across all enrolling seasons using \nadjusted Cox models stratified by trial entry season. Participants were \ncategorized by EAL (\u2264high school, post-high school or trade, and \u2265college).\nRESULTS: Of the 4912 participants (mean age: 65.5\u2009years, 28% female, ",
+    "entities": [
+      "EAL",
+      "EAL",
+      "EAL",
+      "HIGH-DOSE TRIVALENT",
+      "STANDARD-DOSE"
+    ]
+  },
+  {
+    "abstract_index": 358,
+    "abstract_text": "Xie S(1), Su Y(2), Zhao Y(3), Du Y(1), Guo Z(4), Gu X(5), Sun J(6), Javanbakht \nM(7), He D(3), Zhang J(5), Zhang Y(5), Wang K(8), Zhao S(9).",
+    "entities": [
+      "SU Y(2",
+      "DU"
+    ]
+  },
+  {
+    "abstract_index": 365,
+    "abstract_text": "Kurpas D(1), Stefanicka-Wojtas D(1), Soll-Morka A(1)(2), Lomper K(1), \nUchmanowicz B(1), Blahova B(3), Bredelyt\u0117 A(4), Dumitra GG(5), Hud\u00e1\u010dkov\u00e1 V(6), \nJavorska K(7), Juh\u00e1sz Z(8), Manulik S(1), Mohos A(8)(9), Skarbalius E(10), \nTkachenko VI(11), Uchmanowicz I(1).",
+    "entities": [
+      "DUMITRA"
+    ]
+  },
+  {
+    "abstract_index": 366,
+    "abstract_text": "Author information:\n(1)Department of Nursing, Wroclaw Medical University, Wroc\u0142aw, Poland.\n(2)Department of Family Medicine and Public Health, University of Opole, Opole, \nPoland.\n(3)EURIPA, Slovak Society of General Practitioners, Krompachy, Slovak Republic.\n(4)Department of Nursing, Klaipeda University, Klaipeda, Lithuania.\n(5)Family Medicine Department, University of Medicine and Pharmacy of Craiova, \nCraiova, Romania.\n(6)The London School of Hygiene and Tropical Medicine, University of London, \nLondon, UK.\n(7)Department of Preventive Medicine, Charles University, Hradec Kr\u00e1lov\u00e9, Czech \nRepublic.\n(8)Department of Family Medicine, University of Szeged, Albert Szent-Gy\u00f6rgyi \nMedical School, Szeged, Hungary.\n(9)Department of Family Medicine, Semmelweis University, Budapest, Hungary.\n(10)Department of Public Health, Klaipeda University, Klaipeda, Lithuania.\n(11)Department of Internal Medicine and Training Centre of Family Medicine, \nBogomolets National Medical University, Kyiv, Ukraine.",
+    "entities": [
+      "UK"
+    ]
+  }
+]

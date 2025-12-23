@@ -1,0 +1,29 @@
+[
+  {
+    "abstract_index": 4,
+    "entities": [
+      "NPS"
+    ]
+  },
+  {
+    "abstract_index": 18,
+    "entities": [
+      "CD4"
+    ]
+  },
+  {
+    "abstract_index": 23,
+    "entities": [
+      "PRL"
+    ]
+  },
+  {
+    "abstract_index": 25,
+    "entities": [
+      "NFAT5",
+      "PTMS",
+      "SET",
+      "SRC"
+    ]
+  }
+]

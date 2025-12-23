@@ -1,0 +1,439 @@
+[
+  {
+    "abstract_index": 1,
+    "abstract_text": "1. AMB Express. 2025 Jun 11;15(1):89. doi: 10.1186/s13568-025-01900-x.",
+    "entities": [
+      "AMB"
+    ]
+  },
+  {
+    "abstract_index": 2,
+    "abstract_text": "Immunomodulatory potential of Toxoplasma gondii lysate in C57BL/6 mouse model of autoimmune encephalomyelitis.",
+    "entities": []
+  },
+  {
+    "abstract_index": 3,
+    "abstract_text": "Hajizadeh M(1)(2), Motavallihaghi S(3), Badakhsh E(1), Kazemi T(4), Pagheh AS(5), Hatam-Nahavandi K(6), Ahmadpour E(7)(8)(9).",
+    "entities": []
+  },
+  {
+    "abstract_index": 4,
+    "abstract_text": "(1)Infectious and Tropical Diseases Research Center, Tabriz University of Medical Sciences, Tabriz, Iran. (2)Drug Applied Research Center, Tabriz University of Medical Sciences, Tabriz, (3)Department of Medical Parasitology and Mycology, School of Medicine, Hamadan University of Medical Sciences, Hamadan, Iran. (4)Immunology Research Center, Tabriz University of Medical Sciences, Tabriz, (5)Infectious Diseases Research Center, Birjand University of Medical Sciences, (6)Iranshahr University of Medical Sciences, Iranshahr, Iran. (7)Infectious and Tropical Diseases Research Center, Tabriz University of Medical Sciences, Tabriz, Iran. ehsanahmadpour@gmail.com. (8)Stem Cell Research Center, Department of Applied Cell Sciences, Tabriz University of Medical Sciences, Tabriz, Iran. ehsanahmadpour@gmail.com. (9)Department of Parasitology and Mycology, Tabriz University of Medical Sciences, PO Box: 14155-6446, Tabriz, Iran. ehsanahmadpour@gmail.com.",
+    "entities": []
+  },
+  {
+    "abstract_index": 5,
+    "abstract_text": "Multiple sclerosis (MS) is a debilitating autoimmune disease characterized by chronic inflammation and demyelination within the central nervous system. Immunotherapy is an essential part of managing MS symptoms and progression. This study aimed to evaluate the immunomodulatory effects of Toxoplasma gondii lysate antigens (TLA) in a C57BL/6 mouse model of experimental autoimmune encephalomyelitis (EAE). Eighteen mice were randomly assigned into three groups: healthy controls, EAE-induced mice, and EAE-induced mice treated with TLA. Clinical scores were recorded daily for all mice. To assess immune responses, mRNA and protein expression levels in isolated splenocytes were measured using quantitative real-time PCR and ELISA, respectively. In addition, histological analyses were performed to evaluate inflammation and demyelination across the experimental groups. TLA-treated mice exhibited significantly reduced clinical scores and demyelination compared to the untreated EAE group. The treat",
+    "entities": []
+  },
+  {
+    "abstract_index": 6,
+    "abstract_text": "\u00a9 2025. The Author(s).",
+    "entities": []
+  },
+  {
+    "abstract_index": 7,
+    "abstract_text": "DOI: 10.1186/s13568-025-01900-x",
+    "entities": [
+      "DOI:"
+    ]
+  },
+  {
+    "abstract_index": 8,
+    "abstract_text": "Conflict of interest statement: Declarations. Ethics approval and consent to participate: The animal study protocol was approved by the Ethics Committee of Tabriz University of Medical Sciences, Tabriz, Iran (protocol code IR.TBZMED.VCR.REC. 1400.153). Informed consent: Not applicable. Competing interests: The authors declare no competing interests.",
+    "entities": []
+  },
+  {
+    "abstract_index": 9,
+    "abstract_text": "2. J Appl Lab Med. 2025 Jun 11:jfaf072. doi: 10.1093/jalm/jfaf072. Online ahead",
+    "entities": []
+  },
+  {
+    "abstract_index": 10,
+    "abstract_text": "Detection of Anti-RuvBL1/2 Autoantibodies by Targeted Liquid Chromatography-Tandem Mass Spectrometry.",
+    "entities": [
+      "Anti-RuvBL1/2"
+    ]
+  },
+  {
+    "abstract_index": 11,
+    "abstract_text": "Dehaemers T(1)(2), Michiels B(1)(2), Derua R(3), Piette Y(4)(5), Bonroy C(6)(7), De Leeuw J(2)(8), Dillaerts D(2), Peersman N(1), Cockx M(2)(9), De Waal T(1), Vermeersch P(1), Matsushita T(10), Smith V(5)(11), Vulsteke JB(8)(12), De Langhe E(8), Bossuyt X(1)(2)(9).",
+    "entities": [
+      "Michiels B(1)(2",
+      "Leeuw J(2)(8",
+      "D(2"
+    ]
+  },
+  {
+    "abstract_index": 12,
+    "abstract_text": "(1)Department of Laboratory Medicine, University Hospitals Leuven, Leuven, (2)Department of Microbiology, Immunology and Transplantation, Clinical and Diagnostic Immunology, KU Leuven, Leuven, Belgium. (3)Laboratory for Protein Phosphorylation and Proteomics, KU Leuven, Leuven, (4)Internal Medicine, Ghent University, Ghent, Belgium. (5)Rheumatology, Ghent University Hospital, Ghent, Belgium. (6)Diagnostic Sciences, Ghent University, Ghent, Belgium. (7)Laboratory Medicine, Ghent University Hospital, Ghent, Belgium. (8)Department of Rheumatology, University Hospitals Leuven, Leuven, Belgium. (9)PharmAbs The KU Leuven Antibody Center, KU Leuven, Leuven, Belgium. (10)Department of Dermatology, Faculty of Medicine, Institute of Medical, Pharmaceutical and Health Sciences, Kanazawa University, Kanazawa, Japan. (11)Internal Medicine, Unit for Molecular Immunology and Inflammation, VIB Inflammation Research Center (IRC), Ghent University, Ghent, Belgium. (12)Department of Development and Regen",
+    "entities": []
+  },
+  {
+    "abstract_index": 13,
+    "abstract_text": "BACKGROUND: Anti-RuvBL1/2 autoantibodies are found in patients with systemic sclerosis and systemic sclerosis-myositis overlap syndrome. Anti-RuvBL1/2 antibodies recognize conformational epitopes of the RuvBL1/2 complex, which complicates detection by solid phase assays. Here, we propose a method for detection of anti-RuvBL1/2 autoantibodies based on liquid phase immunoprecipitation combined with quantification of the precipitated RuvBL1/2 by METHODS: Serum antibodies of patients (n = 13) and controls (n = 60) were captured by and cross-linked to protein A/G magnetic beads and incubated with HeLa nuclear cell extract. Captured proteins were eluted and digested with trypsin. The digested antigen peptides were analyzed by liquid chromatography linked to a triple quadrupole mass spectrometer operating in multiple reaction monitoring (MRM) acquisition mode. Detected signals (peak areas) were quantified. Synthetic proteotypic peptides were used for quality control and quantification purpose",
+    "entities": [
+      "Anti-RuvBL1/2"
+    ]
+  },
+  {
+    "abstract_index": 14,
+    "abstract_text": "\u00a9 Association for Diagnostics & Laboratory Medicine 2025. All rights reserved. For commercial re-use, please contact reprints@oup.com for reprints and translation rights for reprints. All other permissions can be obtained through our RightsLink service via the Permissions link on the article page on our site\u2014for further information please contact journals.permissions@oup.com.",
+    "entities": []
+  },
+  {
+    "abstract_index": 15,
+    "abstract_text": "DOI: 10.1093/jalm/jfaf072",
+    "entities": []
+  },
+  {
+    "abstract_index": 16,
+    "abstract_text": "3. Naunyn Schmiedebergs Arch Pharmacol. 2025 Jun 11. doi: 10.1007/s00210-025-04347-w. Online ahead of print.",
+    "entities": []
+  },
+  {
+    "abstract_index": 17,
+    "abstract_text": "A randomized trial on efficacy of purified cannabidiol on spasticity in multiple sclerosis patients with gait problems: first report in Iran.",
+    "entities": []
+  },
+  {
+    "abstract_index": 18,
+    "abstract_text": "Mousavi P(1), Emadzadeh M(2), Karimikhoshnoudian B(3), Sahraian MA(4), Ghaffari M(5), Shaygannejad V(6), Payere M(1), Baghaei A(1), Zabeti A(7), Nahayati M(8).",
+    "entities": [
+      "Mousavi P(1",
+      "M(1",
+      "Zabeti A(7"
+    ]
+  },
+  {
+    "abstract_index": 19,
+    "abstract_text": "(1)Department of Neurology, Faculty of Medicine, Mashhad University of Medical Sciences, Mashhad, Iran. (2)Clinical Research Development Unit, Ghaem Hospital, Mashhad University of Medical Sciences, Mashhad, Iran. (3)Faculty of Medicine, Islamic Azad University of Tehran Medical Sciences, (4)Department of Neurology, Tehran University of Medical Sciences, Tehran, Iran. (5)Department of Neurology, Shahid Beheshti University of Medical Sciences, (6)Department of Neurology, Isfahan University of Medical Sciences, Isfahan, (7)Department of Neurology and Rehabilitation Medicine, University of Cincinnati, Cincinnati, OH, USA. (8)Department of Neurology, Faculty of Medicine, Mashhad University of Medical Sciences, Mashhad, Iran. nahayatim.aa@gmail.com.",
+    "entities": []
+  },
+  {
+    "abstract_index": 20,
+    "abstract_text": "This study aims to assess the effectiveness of pure cannabidiol (CBD) in reducing spasticity in multiple sclerosis (MS) patients with spasticity-related walking difficulties.\u00a049Forty-nine MS patients were randomly assigned to receive either CBD C2 oral drops (n = 24, initially 5 mg/day, increasing to 70 mg/day over 2 weeks, and 80 mg/day from the third\u00a0week to the fourth week) or a placebo (n = 25) at Ghaem Hospital, Mashhad, Iran. After one 1\u00a0month of treatment, the timed 25-foot walk (T25-FW) test was conducted, and patients\u00a0completed several questionnaires, including the Modified Fatigue Impact Scale (MFIS), Multiple\u00a0Sclerosis Walking Scale (MSWS-12), Urinary Frequency, Pittsburgh Sleep Quality Index\u00a0(PSQI), Beck Depression Inventory (BDI-II), and EuroQoL (EQ-5D).The duration of the T25-FW test decreased in both groups, but the reduction was significantly greater in the intervention group (IG) compared to the placebo group (PG) (p\u2009=\u20090.031). Both groups experienced a reduction in max",
+    "entities": [
+      "CBD C2"
+    ]
+  },
+  {
+    "abstract_index": 21,
+    "abstract_text": "\u00a9 2025. The Author(s), under exclusive licence to Springer-Verlag GmbH Germany, part of Springer Nature.",
+    "entities": []
+  },
+  {
+    "abstract_index": 22,
+    "abstract_text": "DOI: 10.1007/s00210-025-04347-w",
+    "entities": []
+  },
+  {
+    "abstract_index": 23,
+    "abstract_text": "Conflict of interest statement: Declarations. Ethics approval: This study was performed in line with the principles of the Declaration of Helsinki. Approval was granted by the ethics committee of Mashhad University of Medical Sciences (IR.MUMS.MEDICAL.REC.1401.194), and the trial was registered with the Iranian Registry of Clinical Trials (IRCT) under the number IRCT20220815055709 N1- June 14, 2022. Competing interests: The authors declare no competing interests.",
+    "entities": []
+  },
+  {
+    "abstract_index": 24,
+    "abstract_text": "4. Cells. 2025 May 25;14(11):778. doi: 10.3390/cells14110778.",
+    "entities": []
+  },
+  {
+    "abstract_index": 25,
+    "abstract_text": "The cGAS/STING Pathway: Friend or Foe in Regulating Cardiomyopathy.",
+    "entities": [
+      "Foe"
+    ]
+  },
+  {
+    "abstract_index": 26,
+    "abstract_text": "Wang W(1), Gao Y(1), Lee HK(2)(3), Yu AC(4), Kipp M(5), Kaddatz H(5)(6), Zhan",
+    "entities": [
+      "M(5"
+    ]
+  },
+  {
+    "abstract_index": 27,
+    "abstract_text": "(1)Institute for AI in Medicine, Faculty of Medicine, Macau University of Science and Technology, Macau 999087, China. (2)Departments of Pediatrics, Baylor College of Medicine, Houston, TX 77030, (3)Jan and Dan Duncan Neurological Research Institute, Texas Children's Hospital, Houston, TX 77030, USA. (4)Neuroscience Research Institute, School of Basic Medical Sciences, Peking University Health Science Center, Beijing 100191, China. (5)Institute of Anatomy, Rostock University Medical Center, Gertrudenstra\u00dfe 9, 18057 Rostock, Germany. (6)Department of Neurology, Rostock University Medical Center, Schillingallee 36, 18057 Rostock, Germany.",
+    "entities": [
+      "Gertrudenstra\u00dfe 9, 18057"
+    ]
+  },
+  {
+    "abstract_index": 28,
+    "abstract_text": "Inflammation is a central hallmark of cardiomyopathy, where misdirected immune responses contribute to chronic myocardial dysfunction. Among the emerging molecular mechanisms implicated in this process, the cyclic GMP-AMP synthase (cGAS)/stimulator of interferon genes (STING) signaling pathway has garnered increasing attention. Acting as a key cytosolic DNA sensor, the cGAS/STING pathway orchestrates inflammatory responses triggered by microbial infections or endogenous cellular stressors such as autophagy and apoptosis. Despite its pivotal role, the precise molecular mechanisms regulating this pathway and its role in cardiomyopathy-associated inflammation remain poorly understood and subject to ongoing debate. To address this scientific gap, we first reviewed key findings on cGAS/STING signaling in various forms of cardiomyopathy, drawing from in vivo and in vitro studies, as well as clinical samples. In the next step, we explored how the cGAS/STING pathway could be modulated by speci",
+    "entities": [
+      "interferon",
+      "STING"
+    ]
+  },
+  {
+    "abstract_index": 29,
+    "abstract_text": "DOI: 10.3390/cells14110778",
+    "entities": [
+      "DOI:"
+    ]
+  },
+  {
+    "abstract_index": 30,
+    "abstract_text": "5. Ann Neurol. 2025 Jun 11. doi: 10.1002/ana.27281. Online ahead of print.",
+    "entities": []
+  },
+  {
+    "abstract_index": 31,
+    "abstract_text": "Effect of Cumulative Exposure to Ocrelizumab on Memory B-Cell Repopulation Dynamics in Multiple Sclerosis.",
+    "entities": []
+  },
+  {
+    "abstract_index": 32,
+    "abstract_text": "Disanto G(1)(2), Sacco R(1), Mallucci G(1), Zecca C(#)(1)(2), Gobbi C(#)(1)(2).",
+    "entities": []
+  },
+  {
+    "abstract_index": 33,
+    "abstract_text": "(1)Multiple Sclerosis Center, Department of Neurology, Neurocenter of Southern Switzerland (NSI), Regional Hospital of Lugano, Ente Ospedaliero Cantonale, (2)Faculty of Biomedical Sciences, University of Italian Switzerland (USI), (#)Contributed equally",
+    "entities": []
+  },
+  {
+    "abstract_index": 34,
+    "abstract_text": "OBJECTIVE: Extended interval dosing protocols of B-cell-depleting therapies in multiple sclerosis (MS) are being developed, but intervals between infusions are often arbitrary. We describe total and memory B-cell repopulation dynamics in MS patients on a memory B-cell-guided extended interval dosing ocrelizumab (OCR) METHODS: OCR was administered on peripheral CD19+ CD27+ memory B-cell repopulation (\u22651\u2009cell/\u03bcL), monitored using fluorescence-activated cell sorting. Associations with CD19+ B\u2009cells and CD19+ CD27+ memory B\u2009cells were tested using mixed-effect hurdle models, with rate ratios (RR) predicting cell counts and odds ratios (OR) predicting cell depletion. RESULTS: We collected 1,369 samples from 101 patients, 61.4% women, aged 42.2\u2009years (IQR 32.3-51.1\u2009years) and follow up 4.1\u2009years (IQR 2.9-5.2\u2009years). The median time between samples and previous OCR infusion was 6.6\u2009months (IQR 4.7-8.8\u2009months). Time since previous OCR infusion was positively associated with CD19+ B\u2009cells (RR\u2009=",
+    "entities": [
+      "CD27",
+      "CD19",
+      "CD19",
+      "CD27",
+      "CD19"
+    ]
+  },
+  {
+    "abstract_index": 35,
+    "abstract_text": "\u00a9 2025 American Neurological Association.",
+    "entities": []
+  },
+  {
+    "abstract_index": 36,
+    "abstract_text": "DOI: 10.1002/ana.27281",
+    "entities": [
+      "DOI: 10.1002/ana.27281"
+    ]
+  },
+  {
+    "abstract_index": 37,
+    "abstract_text": "6. FASEB J. 2025 Jun 15;39(11):e70719. doi: 10.1096/fj.202500075RR.",
+    "entities": []
+  },
+  {
+    "abstract_index": 38,
+    "abstract_text": "FOXP3(+) Macrophage-Derived Amphiregulin Promotes White Matter Repair of Experimental Autoimmune Encephalomyelitis.",
+    "entities": [
+      "Amphiregulin"
+    ]
+  },
+  {
+    "abstract_index": 39,
+    "abstract_text": "Wu S(1), Shen S(1), Sun W(1), Zhao Y(1), Zhang J(1), Wang Z(1), Cai W(1), Lu",
+    "entities": [
+      "Cai W(1"
+    ]
+  },
+  {
+    "abstract_index": 40,
+    "abstract_text": "(1)Department of Neurology, Mental and Neurological Disease Research Center, the Third Affiliated Hospital of Sun Yat-sen University, Guangzhou, China.",
+    "entities": []
+  },
+  {
+    "abstract_index": 41,
+    "abstract_text": "Multiple sclerosis (MS) is characterized by episodes of inflammatory demyelination followed by varying degrees of remyelination. Macrophages play a pivotal role in both processes. Understanding how macrophages modulate their plasticity to facilitate remyelination in MS holds significant therapeutic potential, yet this mechanism remains poorly understood. In this study, we demonstrate that the digestion of myelin debris by macrophages triggers the activation of FOXP3 signaling, which induces a pro-regenerative phenotype. Specifically, we generated macrophage-specific Foxp3 conditional knockout mice and show that FOXP3+ macrophages promote oligodendrocyte progenitor cell differentiation by producing amphiregulin (AREG), a neurotrophic factor. This mechanism enhances recovery in experimental autoimmune encephalomyelitis. These findings suggest that FOXP3+ macrophages could serve as a promising therapeutic",
+    "entities": [
+      "myelin debris",
+      "FOXP3",
+      "macrophage-specific Foxp3",
+      "FOXP3+",
+      "amphiregulin",
+      "AREG",
+      "neurotrophic",
+      "FOXP3+"
+    ]
+  },
+  {
+    "abstract_index": 42,
+    "abstract_text": "\u00a9 2025 Federation of American Societies for Experimental Biology.",
+    "entities": []
+  },
+  {
+    "abstract_index": 43,
+    "abstract_text": "DOI: 10.1096/fj.202500075RR",
+    "entities": []
+  },
+  {
+    "abstract_index": 44,
+    "abstract_text": "7. Neurol Neurochir Pol. 2025 Jun 11. doi: 10.5603/pjnns.103964. Online ahead of",
+    "entities": [
+      "Jun 11"
+    ]
+  },
+  {
+    "abstract_index": 45,
+    "abstract_text": "Role of central vein sign in multiple sclerosis management: a systematic",
+    "entities": []
+  },
+  {
+    "abstract_index": 46,
+    "abstract_text": "Wo\u0142os J(1)(2), Grodzka O(3)(4), Kochanowski J(3), Domitrz I(3).",
+    "entities": []
+  },
+  {
+    "abstract_index": 47,
+    "abstract_text": "(1)Department of Neurology, Faculty of Medicine and Dentistry, Medical University of Warsaw, Warsaw, Poland. justyna.wolos@wum.edu.pl. (2)Doctoral School, Medical University of Warsaw, Warsaw, Poland. justyna.wolos@wum.edu.pl. (3)Department of Neurology, Faculty of Medicine and Dentistry, Medical University of Warsaw, Warsaw, Poland. (4)Doctoral School, Medical University of Warsaw, Warsaw, Poland.",
+    "entities": [
+      "Warsaw",
+      "Warsaw",
+      "Warsaw",
+      "Warsaw",
+      "Warsaw",
+      "Warsaw",
+      "Warsaw",
+      "Warsaw"
+    ]
+  },
+  {
+    "abstract_index": 48,
+    "abstract_text": "INTRODUCTION: Multiple sclerosis (MS) is known to be an inflammatory disease of the central nervous system (CNS), with its typical neuropathological characteristics being demyelinating white matter lesions, relative preservation of axons, and astrogliosis. Although the criteria for MS diagnosis have been regularly updated, two main elements have remained unchanged: the obligatory proof for dissemination of pathological lesions in both time and space. However, not all presentations are clear, and doubts about the diagnosis sometimes arise. The central vein sign (CVS) is a neuroimaging feature that has attracted growing interest in terms of MS diagnosis, differentiation, and general management. The evidence regarding the use of CVS as an MS imaging marker has accumulated rapidly, with diverse CVS assessment rules being proposed for implementation into the diagnostic criteria. MATERIAL AND METHODS: We aimed to thoroughly assess the utility of CVS in MS management. A systematic review was ",
+    "entities": [
+      "axons"
+    ]
+  },
+  {
+    "abstract_index": 49,
+    "abstract_text": "DOI: 10.5603/pjnns.103964",
+    "entities": [
+      "DOI: 10.5603/pjnns.103964"
+    ]
+  },
+  {
+    "abstract_index": 50,
+    "abstract_text": "8. Med Int (Lond). 2025 May 21;5(4):44. doi: 10.3892/mi.2025.243. eCollection",
+    "entities": []
+  },
+  {
+    "abstract_index": 51,
+    "abstract_text": "Aggressive intracranial meningioma associated with multiple sclerosis: A case report and literature review.",
+    "entities": []
+  },
+  {
+    "abstract_index": 52,
+    "abstract_text": "Patel T(1), Fatima I(2), Chandrasekaran SH(3), Rameshkumar SS(3), Makky H(4), Ali S(5), Suvra Patra S(6), Qamar Y(7).",
+    "entities": [
+      "Patel T(1"
+    ]
+  },
+  {
+    "abstract_index": 53,
+    "abstract_text": "(1)Trinity Medical Sciences University School of Medicine, Kingstown VC0100, Saint Vincent and the Grenadines. (2)Holy Name Medical Center, Teaneck, NJ 07666, USA. (3)Government Medical College Omandurar, Chennai, Tamil Nadu 600002, India. (4)Faculty of Medicine, Assiut University, Assiut 71515, Egypt. (5)Peninsula Medical School, University of Plymouth, Derriford Road, Plymouth (6)Calcutta National Medical College, Kolkata, West Bengal 700014, India. (7)Department of Obstetrics and Gynecology, King George's Medical University, Lucknow, Uttar Pradesh 226003, India.",
+    "entities": []
+  },
+  {
+    "abstract_index": 54,
+    "abstract_text": "Meningiomas are the most common primary tumors of the central nervous system (CNS) and often require radiation therapy (RT), which can lead to the development of complications, such as radiation-induced demyelination. The present study describes the case of a 40-year-old male patient who developed demyelinating lesions following RT for a WHO grade I meningioma, ultimately diagnosed with MS. This condition shares clinical and radiological features with multiple sclerosis, including damage to oligodendrocytes, which are the cells responsible for myelination in the CNS, cognitive impairment, motor dysfunction, and white matter abnormalities on magnetic resonance imaging (MRI). Distinguishing between radiation-induced demyelination and multiple sclerosis can be challenging, particularly in patients with a history of radiation therapy, as MRI findings often overlap. Additionally, radiation therapy may trigger or exacerbate multiple sclerosis in individuals with pre-existing risk factors or ",
+    "entities": []
+  },
+  {
+    "abstract_index": 55,
+    "abstract_text": "Copyright: \u00a9 2025 Patel et al.",
+    "entities": []
+  },
+  {
+    "abstract_index": 56,
+    "abstract_text": "DOI: 10.3892/mi.2025.243",
+    "entities": []
+  },
+  {
+    "abstract_index": 57,
+    "abstract_text": "Conflict of interest statement: The authors declare that they have no competing",
+    "entities": []
+  },
+  {
+    "abstract_index": 58,
+    "abstract_text": "9. Regen Ther. 2025 May 22;30:92-99. doi: 10.1016/j.reth.2025.05.001. eCollection",
+    "entities": []
+  },
+  {
+    "abstract_index": 59,
+    "abstract_text": "Stem cell therapy for urethra and ureter tissue engineering: A systematic literature review on animal studies.",
+    "entities": []
+  },
+  {
+    "abstract_index": 60,
+    "abstract_text": "Baghaei H(1), Faegh A(1)(2), Jahani S(3), Hekmati P(1), Majidi Zolbin M(1).",
+    "entities": [
+      "S(3",
+      "P(1"
+    ]
+  },
+  {
+    "abstract_index": 61,
+    "abstract_text": "(1)Pediatric Urology and Regenerative Medicine Research Center, Children's Medical Center, Gene, Cell & Tissue Research Institute, Tehran University of Medical Sciences, Tehran, Iran. (2)School of Medicine, Alborz University of Medical Sciences, Karaj, Iran. (3)Multiple Sclerosis Research Center, School of Medicine, Tehran University of Medical Sciences, Tehran, Iran.",
+    "entities": []
+  },
+  {
+    "abstract_index": 62,
+    "abstract_text": "The present study investigates the optimal stem cells for using in ureter and urethra tissue engineering by systematically reviewing the literature. Scopus, PubMed, and Embase databases were searched up to December 2024 to find original studies investigating ureter and urethra tissue engineering by seeding stem cells on the scaffolds in animal models, which resulted in the identification of 1191 studies. Finally, 26 studies were included. Eighteen and eight studies tried urethra and ureter tissue regeneration, respectively. Adipose-derived stem cells were the most commonly used for tissue engineering of the ureter and urethra, with 14 studies. Bone marrow-derived stem cells were involved in 5 studies, urine-derived in 3, muscle-derived stem/precursor cells in 3, and human amniotic membrane-derived mesenchymal stem cells in 1. Bladder acellular matrix, artery extracellular matrix, and small intestinal submucosa were non-synthetic seeded scaffolds that were used in 10 studies. However, s",
+    "entities": [
+      "urine-derived"
+    ]
+  },
+  {
+    "abstract_index": 63,
+    "abstract_text": "\u00a9 2025 The Author(s).",
+    "entities": []
+  },
+  {
+    "abstract_index": 64,
+    "abstract_text": "DOI: 10.1016/j.reth.2025.05.001",
+    "entities": []
+  },
+  {
+    "abstract_index": 65,
+    "abstract_text": "Conflict of interest statement: The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.",
+    "entities": []
+  },
+  {
+    "abstract_index": 66,
+    "abstract_text": "10. Comput Struct Biotechnol J. 2025 May 12;27:2014-2033. doi: 10.1016/j.csbj.2025.05.003. eCollection 2025.",
+    "entities": []
+  },
+  {
+    "abstract_index": 67,
+    "abstract_text": "Assessing the role of volumetric brain information in multiple sclerosis",
+    "entities": []
+  },
+  {
+    "abstract_index": 68,
+    "abstract_text": "Shen AA(1), McLoughlin A(2), Vernon Z(1), Lin J(3), Carano RAD(4), Bickel PJ(1)(2), Song Z(4), Huang H(1)(2).",
+    "entities": [
+      "McLoughlin A(2"
+    ]
+  },
+  {
+    "abstract_index": 69,
+    "abstract_text": "(1)Department of Statistics, UC Berkeley, Berkeley, CA, USA. (2)Division of Biostatistics, UC Berkeley, Berkeley, CA, USA. (3)Department of Statistical Science, Duke University, Durham, NC, USA. (4)Analytics and Medical Imaging, Product Development, Genentech Inc., South San",
+    "entities": [
+      "CA",
+      "CA"
+    ]
+  },
+  {
+    "abstract_index": 70,
+    "abstract_text": "Multiple sclerosis is a chronic autoimmune disease that affects the central nervous system. Understanding multiple sclerosis progression and identifying the implicated brain structures is crucial for personalized treatment decisions. Deformation-based morphometry utilizes anatomical magnetic resonance imaging to quantitatively assess volumetric brain changes at the voxel level, providing insight into how each brain region contributes to clinical progression with regards to neurodegeneration. Utilizing such voxel-level data from a relapsing multiple sclerosis clinical trial, we extend a model-agnostic feature importance metric to identify a robust and predictive feature set that corresponds to clinical progression. These features correspond to brain regions that are clinically meaningful in MS disease research, demonstrating their scientific relevance. When used to predict progression using classical survival models and 3D convolutional neural networks, the identified regions led to the",
+    "entities": []
+  },
+  {
+    "abstract_index": 71,
+    "abstract_text": "DOI: 10.1016/j.csbj.2025.05.003",
+    "entities": []
+  },
+  {
+    "abstract_index": 72,
+    "abstract_text": "Conflict of interest statement: Richard A.D. Carano and Zhuang Song are employees of Genentech/Roche and are stockholders of Roche. The authors have no conflicts of interest to report.",
+    "entities": []
+  }
+]

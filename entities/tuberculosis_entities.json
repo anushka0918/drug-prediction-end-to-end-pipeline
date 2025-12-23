@@ -1,0 +1,73 @@
+[
+  {
+    "abstract_index": 2,
+    "entities": [
+      "TRAPPC6B"
+    ]
+  },
+  {
+    "abstract_index": 7,
+    "entities": [
+      "AKT1",
+      "ESR1",
+      "JUN",
+      "STAT3"
+    ]
+  },
+  {
+    "abstract_index": 9,
+    "entities": [
+      "CD4"
+    ]
+  },
+  {
+    "abstract_index": 10,
+    "entities": [
+      "CD4",
+      "CXCL10"
+    ]
+  },
+  {
+    "abstract_index": 12,
+    "entities": [
+      "TH"
+    ]
+  },
+  {
+    "abstract_index": 13,
+    "entities": [
+      "CRP"
+    ]
+  },
+  {
+    "abstract_index": 15,
+    "entities": [
+      "AMACR"
+    ]
+  },
+  {
+    "abstract_index": 31,
+    "entities": [
+      "EFS"
+    ]
+  },
+  {
+    "abstract_index": 35,
+    "entities": [
+      "CD33"
+    ]
+  },
+  {
+    "abstract_index": 37,
+    "entities": [
+      "CRP"
+    ]
+  },
+  {
+    "abstract_index": 43,
+    "entities": [
+      "KDM7A",
+      "MKRN1"
+    ]
+  }
+]
