@@ -1,4 +1,4 @@
-# EnCure project .gitignore - ignore virtual envs, caches, and large data
+# project .gitignore - ignore virtual envs, caches, and large data
 
 # Python artifacts
 __pycache__/
